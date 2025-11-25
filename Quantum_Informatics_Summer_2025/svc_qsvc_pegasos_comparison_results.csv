@@ -1,4 +1,4 @@
 Model,Accuracy,Type,Features,Training_Samples
-QSVC (ZZFeatureMap),0.8674033149171271,Quantum,8,420
 Classical SVM (RBF),0.861878453038674,Classical,11,420
-Pegasos QSVC (ZZFeatureMap),0.861878453038674,Quantum,8,420
+Pegasos QSVC (ZZFeatureMap),0.861878453038674,Quantum,4,420
+QSVC (ZZFeatureMap),0.856353591160221,Quantum,4,420
