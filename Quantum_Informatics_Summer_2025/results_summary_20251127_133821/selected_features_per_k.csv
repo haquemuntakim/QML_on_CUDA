@@ -1,0 +1,11 @@
+k,selected_features
+2,"Patient addmited to regular ward (1=yes, 0=no);Platelets"
+3,"Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes"
+4,"Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes;Monocytes"
+5,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes;Monocytes"
+6,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes;Eosinophils;Monocytes"
+7,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes;Eosinophils;Monocytes;Aspartate transaminase"
+8,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Leukocytes;Eosinophils;Monocytes;Aspartate transaminase;pO2 (arterial blood gas analysis)"
+9,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Red blood Cells;Leukocytes;Eosinophils;Monocytes;Aspartate transaminase;pO2 (arterial blood gas analysis)"
+10,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Mean platelet volume ;Red blood Cells;Leukocytes;Eosinophils;Monocytes;Aspartate transaminase;pO2 (arterial blood gas analysis)"
+11,"Patient age quantile;Patient addmited to regular ward (1=yes, 0=no);Platelets;Mean platelet volume ;Red blood Cells;Leukocytes;Eosinophils;Monocytes;Aspartate transaminase;Lactic Dehydrogenase;pO2 (arterial blood gas analysis)"
