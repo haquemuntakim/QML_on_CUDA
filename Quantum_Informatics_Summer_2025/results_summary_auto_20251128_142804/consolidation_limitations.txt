@@ -1,0 +1,4 @@
+Consolidated visual created from available data.
+SVC: full per-k aggregated results loaded from results_cpu/svc_feature_size_results.csv if present.
+QSVC/Pegasos: only single-feature entries available from svc_qsvc_pegasos_comparison_results.csv; QSVC per-fold f1s were reconstructed where possible.
+To produce true per-k curves for QSVC/Pegasos, the cross-validation must be run for those models at k=2..11.

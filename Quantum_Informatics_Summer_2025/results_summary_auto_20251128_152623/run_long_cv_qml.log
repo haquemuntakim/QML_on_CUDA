@@ -1,0 +1,65 @@
+[2025-11-28T15:26:23.742533] Starting long CV run (QML env)
+[2025-11-28T15:26:23.742896] Qiskit available: False
+[2025-11-28T15:26:23.743148] Pegasos (SGD) available: True
+[2025-11-28T15:26:23.745857] Loading dataset C:\Users\Owner\OneDrive - University of Texas at San Antonio\Summer 2025-DESKTOP-UDQU6HD\Quantum_Informatics_Summer_2025\QML_on_CUDA\Quantum_Informatics_Summer_2025\covid_sp_dataset.xlsx
+[2025-11-28T15:26:24.419311] Beginning k=2
+[2025-11-28T15:26:24.434324] Using 2 features: ['Patient addmited to regular ward (1=yes, 0=no)', 'Platelets']...
+[2025-11-28T15:27:31.416271] Completed SVC for k=2
+[2025-11-28T15:27:31.416852] Skipping QSVC (qiskit not available)
+[2025-11-28T15:27:31.606911] Completed Pegasos for k=2
+[2025-11-28T15:27:31.607406] Finished k=2
+[2025-11-28T15:27:31.607705] Beginning k=3
+[2025-11-28T15:27:31.620678] Using 3 features: ['Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes']...
+[2025-11-28T15:28:34.351455] Completed SVC for k=3
+[2025-11-28T15:28:34.352158] Skipping QSVC (qiskit not available)
+[2025-11-28T15:28:34.550664] Completed Pegasos for k=3
+[2025-11-28T15:28:34.551072] Finished k=3
+[2025-11-28T15:28:34.551380] Beginning k=4
+[2025-11-28T15:28:34.563108] Using 4 features: ['Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes', 'Monocytes']...
+[2025-11-28T15:29:38.905626] Completed SVC for k=4
+[2025-11-28T15:29:38.906230] Skipping QSVC (qiskit not available)
+[2025-11-28T15:29:39.119107] Completed Pegasos for k=4
+[2025-11-28T15:29:39.119576] Finished k=4
+[2025-11-28T15:29:39.119975] Beginning k=5
+[2025-11-28T15:29:39.132065] Using 5 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes', 'Monocytes']...
+[2025-11-28T15:30:47.164314] Completed SVC for k=5
+[2025-11-28T15:30:47.164990] Skipping QSVC (qiskit not available)
+[2025-11-28T15:30:47.396856] Completed Pegasos for k=5
+[2025-11-28T15:30:47.397456] Finished k=5
+[2025-11-28T15:30:47.397813] Beginning k=6
+[2025-11-28T15:30:47.410306] Using 6 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes', 'Eosinophils', 'Monocytes']...
+[2025-11-28T15:31:57.172240] Completed SVC for k=6
+[2025-11-28T15:31:57.172663] Skipping QSVC (qiskit not available)
+[2025-11-28T15:31:57.407953] Completed Pegasos for k=6
+[2025-11-28T15:31:57.408409] Finished k=6
+[2025-11-28T15:31:57.408935] Beginning k=7
+[2025-11-28T15:31:57.421278] Using 7 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes', 'Eosinophils', 'Monocytes']...
+[2025-11-28T15:33:10.150249] Completed SVC for k=7
+[2025-11-28T15:33:10.150933] Skipping QSVC (qiskit not available)
+[2025-11-28T15:33:10.403073] Completed Pegasos for k=7
+[2025-11-28T15:33:10.403585] Finished k=7
+[2025-11-28T15:33:10.403952] Beginning k=8
+[2025-11-28T15:33:10.417447] Using 8 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Leukocytes', 'Eosinophils', 'Monocytes']...
+[2025-11-28T15:34:25.773557] Completed SVC for k=8
+[2025-11-28T15:34:25.774230] Skipping QSVC (qiskit not available)
+[2025-11-28T15:34:26.031612] Completed Pegasos for k=8
+[2025-11-28T15:34:26.032002] Finished k=8
+[2025-11-28T15:34:26.032368] Beginning k=9
+[2025-11-28T15:34:26.044375] Using 9 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Red blood Cells', 'Leukocytes', 'Eosinophils']...
+[2025-11-28T15:35:44.459216] Completed SVC for k=9
+[2025-11-28T15:35:44.459801] Skipping QSVC (qiskit not available)
+[2025-11-28T15:35:44.742773] Completed Pegasos for k=9
+[2025-11-28T15:35:44.743288] Finished k=9
+[2025-11-28T15:35:44.743634] Beginning k=10
+[2025-11-28T15:35:44.755682] Using 10 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Mean platelet volume ', 'Red blood Cells', 'Leukocytes']...
+[2025-11-28T15:37:06.015994] Completed SVC for k=10
+[2025-11-28T15:37:06.016744] Skipping QSVC (qiskit not available)
+[2025-11-28T15:37:06.327343] Completed Pegasos for k=10
+[2025-11-28T15:37:06.327951] Finished k=10
+[2025-11-28T15:37:06.328276] Beginning k=11
+[2025-11-28T15:37:06.341949] Using 11 features: ['Patient age quantile', 'Patient addmited to regular ward (1=yes, 0=no)', 'Platelets', 'Mean platelet volume ', 'Red blood Cells', 'Leukocytes']...
+[2025-11-28T15:38:31.793807] Completed SVC for k=11
+[2025-11-28T15:38:31.794756] Skipping QSVC (qiskit not available)
+[2025-11-28T15:38:32.106376] Completed Pegasos for k=11
+[2025-11-28T15:38:32.107277] Finished k=11
+[2025-11-28T15:38:32.108218] All k complete. Exiting.

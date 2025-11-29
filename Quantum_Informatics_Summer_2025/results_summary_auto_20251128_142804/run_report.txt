@@ -1,0 +1,4 @@
+SVC_10fold_count: 10
+QSVC_zz_rows: 5
+QSVC_pauli_rows: 5
+comparison_rows: 2

@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../../Downloads/10__Quantum_Machine_Learning_Implementation_Analysis_on_Covid_19_Test_Results_Dataset__Review_"
+		}
+	],
+	"settings": {
+		"powershell.cwd": "QML_on_CUDA"
+	}
+}

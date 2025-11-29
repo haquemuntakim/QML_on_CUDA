@@ -1,0 +1,80 @@
+{
+  "notebook_kernelspec": {
+    "display_name": "QML",
+    "language": "python",
+    "name": "python3"
+  },
+  "installed": {
+    "metal-kernel": {
+      "path": "C:\\Users\\Owner\\AppData\\Roaming\\jupyter\\kernels\\metal-kernel\\kernel.json",
+      "kernel.json": {
+        "argv": [
+          "C:\\Users\\Owner\\anaconda3\\envs\\qiskit-metal\\python.exe",
+          "-m",
+          "ipykernel_launcher",
+          "-f",
+          "{connection_file}"
+        ],
+        "display_name": "metal-kernel",
+        "language": "python",
+        "metadata": {
+          "debugger": true
+        }
+      }
+    },
+    "qismet": {
+      "path": "C:\\Users\\Owner\\AppData\\Roaming\\jupyter\\kernels\\qismet\\kernel.json",
+      "kernel.json": {
+        "argv": [
+          "C:\\Users\\Owner\\anaconda3\\envs\\qismet\\python.exe",
+          "-Xfrozen_modules=off",
+          "-m",
+          "ipykernel_launcher",
+          "-f",
+          "{connection_file}"
+        ],
+        "display_name": "qismet",
+        "language": "python",
+        "metadata": {
+          "debugger": true
+        }
+      }
+    },
+    "qismetkernel": {
+      "path": "C:\\Users\\Owner\\AppData\\Roaming\\jupyter\\kernels\\qismetkernel\\kernel.json",
+      "kernel.json": {
+        "argv": [
+          "C:\\Users\\Owner\\anaconda3\\envs\\qismet\\python.exe",
+          "-Xfrozen_modules=off",
+          "-m",
+          "ipykernel_launcher",
+          "-f",
+          "{connection_file}"
+        ],
+        "display_name": "qismetkernel",
+        "language": "python",
+        "metadata": {
+          "debugger": true
+        }
+      }
+    },
+    "python3": {
+      "path": "c:\\Users\\Owner\\anaconda3\\envs\\QML\\share\\jupyter\\kernels\\python3\\kernel.json",
+      "kernel.json": {
+        "argv": [
+          "C:/Users/Owner/anaconda3/envs/QML\\python.exe",
+          "-Xfrozen_modules=off",
+          "-m",
+          "ipykernel_launcher",
+          "-f",
+          "{connection_file}"
+        ],
+        "display_name": "Python 3 (ipykernel)",
+        "language": "python",
+        "metadata": {
+          "debugger": true
+        }
+      }
+    }
+  }
+}
